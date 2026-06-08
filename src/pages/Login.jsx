@@ -1,7 +1,10 @@
-
+import { useNavigate } from "react-router-dom";
 import veroLoginLogo from "../assets/vero-logo-original.png";
 
 function Login() {
+
+  const navigate = useNavigate();
+
   return (
     <div
       style={{
@@ -110,9 +113,12 @@ function Login() {
 
           </div>
 
-          <button className="btn btn-primary w-100 py-2 mb-4">
-            Sign In
-          </button>
+          <button
+  className="btn btn-primary w-100 py-2 mb-4"
+  onClick={() => navigate("/dashboard")}
+>
+  Sign In
+</button>
 
           <div className="d-flex align-items-center mb-4">
 
